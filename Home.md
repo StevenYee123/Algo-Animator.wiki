@@ -13,3 +13,5 @@ Styling and extra demonstration logic to restart search.
 ### Day 5
 ** BONUS ** Add extra searching algorithms 
 
+## Visual 
+![Visual](https://github.com/StevenYee123/Algo-Animator/blob/master/wireframe.png)
